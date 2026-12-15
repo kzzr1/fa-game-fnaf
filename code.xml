@@ -90,6 +90,11 @@
                       <type>NUMBER</type>
                       <value>0</value>
                     </formula>
+                    <formula category="DURATION_IN_SECONDS">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>0.4</value>
+                    </formula>
                     <formula category="X_DESTINATION">
                       <additionalChildren/>
                       <rightChild>
@@ -99,11 +104,6 @@
                       </rightChild>
                       <type>OPERATOR</type>
                       <value>MINUS</value>
-                    </formula>
-                    <formula category="DURATION_IN_SECONDS">
-                      <additionalChildren/>
-                      <type>NUMBER</type>
-                      <value>0.4</value>
                     </formula>
                   </formulaList>
                 </brick>
@@ -123,15 +123,15 @@
                       <type>NUMBER</type>
                       <value>0</value>
                     </formula>
-                    <formula category="X_DESTINATION">
-                      <additionalChildren/>
-                      <type>NUMBER</type>
-                      <value>200</value>
-                    </formula>
                     <formula category="DURATION_IN_SECONDS">
                       <additionalChildren/>
                       <type>NUMBER</type>
                       <value>0.4</value>
+                    </formula>
+                    <formula category="X_DESTINATION">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>200</value>
                     </formula>
                   </formulaList>
                 </brick>
