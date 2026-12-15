@@ -11,7 +11,7 @@
     <dateTimeUpload></dateTimeUpload>
     <description></description>
     <deviceName>moto g34 5G</deviceName>
-    <gitRemoteUrl></gitRemoteUrl>
+    <gitRemoteUrl>https://github.com/kzzr1/fa-game-fnaf.git</gitRemoteUrl>
     <isCastProject>false</isCastProject>
     <landscapeMode>true</landscapeMode>
     <listeningLanguageTag></listeningLanguageTag>
@@ -22,7 +22,7 @@
     <platform>Android</platform>
     <platformVersion>35</platformVersion>
     <programLicense></programLicense>
-    <programName>fa game fnaf</programName>
+    <programName>fa game fnaf (1)</programName>
     <remixOf></remixOf>
     <scenesEnabled>true</scenesEnabled>
     <screenHeight>720</screenHeight>
@@ -85,6 +85,16 @@
                   <brickId>e7983a00-fded-48ec-ba9b-5c8d3f46c5b6</brickId>
                   <commentedOut>false</commentedOut>
                   <formulaList>
+                    <formula category="DURATION_IN_SECONDS">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>0.4</value>
+                    </formula>
+                    <formula category="Y_DESTINATION">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>0</value>
+                    </formula>
                     <formula category="X_DESTINATION">
                       <additionalChildren/>
                       <rightChild>
@@ -94,16 +104,6 @@
                       </rightChild>
                       <type>OPERATOR</type>
                       <value>MINUS</value>
-                    </formula>
-                    <formula category="Y_DESTINATION">
-                      <additionalChildren/>
-                      <type>NUMBER</type>
-                      <value>0</value>
-                    </formula>
-                    <formula category="DURATION_IN_SECONDS">
-                      <additionalChildren/>
-                      <type>NUMBER</type>
-                      <value>0.4</value>
                     </formula>
                   </formulaList>
                 </brick>
@@ -118,20 +118,20 @@
                   <brickId>a8a7c5b0-fd23-4758-8c14-7c56b93f0cdc</brickId>
                   <commentedOut>false</commentedOut>
                   <formulaList>
-                    <formula category="X_DESTINATION">
+                    <formula category="DURATION_IN_SECONDS">
                       <additionalChildren/>
                       <type>NUMBER</type>
-                      <value>200</value>
+                      <value>0.4</value>
                     </formula>
                     <formula category="Y_DESTINATION">
                       <additionalChildren/>
                       <type>NUMBER</type>
                       <value>0</value>
                     </formula>
-                    <formula category="DURATION_IN_SECONDS">
+                    <formula category="X_DESTINATION">
                       <additionalChildren/>
                       <type>NUMBER</type>
-                      <value>0.4</value>
+                      <value>200</value>
                     </formula>
                   </formulaList>
                 </brick>
