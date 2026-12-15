@@ -52,12 +52,12 @@
                   <brickId>4dcb0384-dc1b-45c7-aa1b-61796e08947a</brickId>
                   <commentedOut>false</commentedOut>
                   <formulaList>
-                    <formula category="Y_POSITION">
+                    <formula category="X_POSITION">
                       <additionalChildren/>
                       <type>NUMBER</type>
                       <value>0</value>
                     </formula>
-                    <formula category="X_POSITION">
+                    <formula category="Y_POSITION">
                       <additionalChildren/>
                       <type>NUMBER</type>
                       <value>0</value>
@@ -85,10 +85,10 @@
                   <brickId>e7983a00-fded-48ec-ba9b-5c8d3f46c5b6</brickId>
                   <commentedOut>false</commentedOut>
                   <formulaList>
-                    <formula category="DURATION_IN_SECONDS">
+                    <formula category="Y_DESTINATION">
                       <additionalChildren/>
                       <type>NUMBER</type>
-                      <value>0.4</value>
+                      <value>0</value>
                     </formula>
                     <formula category="X_DESTINATION">
                       <additionalChildren/>
@@ -100,10 +100,10 @@
                       <type>OPERATOR</type>
                       <value>MINUS</value>
                     </formula>
-                    <formula category="Y_DESTINATION">
+                    <formula category="DURATION_IN_SECONDS">
                       <additionalChildren/>
                       <type>NUMBER</type>
-                      <value>0</value>
+                      <value>0.4</value>
                     </formula>
                   </formulaList>
                 </brick>
@@ -118,20 +118,20 @@
                   <brickId>a8a7c5b0-fd23-4758-8c14-7c56b93f0cdc</brickId>
                   <commentedOut>false</commentedOut>
                   <formulaList>
-                    <formula category="DURATION_IN_SECONDS">
+                    <formula category="Y_DESTINATION">
                       <additionalChildren/>
                       <type>NUMBER</type>
-                      <value>0.4</value>
+                      <value>0</value>
                     </formula>
                     <formula category="X_DESTINATION">
                       <additionalChildren/>
                       <type>NUMBER</type>
                       <value>200</value>
                     </formula>
-                    <formula category="Y_DESTINATION">
+                    <formula category="DURATION_IN_SECONDS">
                       <additionalChildren/>
                       <type>NUMBER</type>
-                      <value>0</value>
+                      <value>0.4</value>
                     </formula>
                   </formulaList>
                 </brick>
@@ -161,6 +161,11 @@
                   <brickId>ba18ee0c-1c75-4997-8477-cf1a95b9abed</brickId>
                   <commentedOut>false</commentedOut>
                   <formulaList>
+                    <formula category="X_POSITION">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>642</value>
+                    </formula>
                     <formula category="Y_POSITION">
                       <additionalChildren/>
                       <rightChild>
@@ -170,11 +175,6 @@
                       </rightChild>
                       <type>OPERATOR</type>
                       <value>MINUS</value>
-                    </formula>
-                    <formula category="X_POSITION">
-                      <additionalChildren/>
-                      <type>NUMBER</type>
-                      <value>642</value>
                     </formula>
                   </formulaList>
                 </brick>
@@ -278,11 +278,6 @@
                       <brickId>950f11af-9293-4131-ae13-e2624bd14c65</brickId>
                       <commentedOut>false</commentedOut>
                       <formulaList>
-                        <formula category="Y_POSITION">
-                          <additionalChildren/>
-                          <type>NUMBER</type>
-                          <value>0</value>
-                        </formula>
                         <formula category="X_POSITION">
                           <additionalChildren/>
                           <rightChild>
@@ -292,6 +287,11 @@
                           </rightChild>
                           <type>OPERATOR</type>
                           <value>MINUS</value>
+                        </formula>
+                        <formula category="Y_POSITION">
+                          <additionalChildren/>
+                          <type>NUMBER</type>
+                          <value>0</value>
                         </formula>
                       </formulaList>
                     </brick>
@@ -318,15 +318,15 @@
                       <brickId>b6d91c91-e44b-4271-950a-5ad0620ce443</brickId>
                       <commentedOut>false</commentedOut>
                       <formulaList>
-                        <formula category="Y_POSITION">
-                          <additionalChildren/>
-                          <type>NUMBER</type>
-                          <value>0</value>
-                        </formula>
                         <formula category="X_POSITION">
                           <additionalChildren/>
                           <type>NUMBER</type>
                           <value>600</value>
+                        </formula>
+                        <formula category="Y_POSITION">
+                          <additionalChildren/>
+                          <type>NUMBER</type>
+                          <value>0</value>
                         </formula>
                       </formulaList>
                     </brick>
