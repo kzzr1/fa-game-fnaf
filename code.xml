@@ -22,7 +22,7 @@
     <platform>Android</platform>
     <platformVersion>35</platformVersion>
     <programLicense></programLicense>
-    <programName>fa game fnaf (1)</programName>
+    <programName>fangame fnaf</programName>
     <remixOf></remixOf>
     <scenesEnabled>true</scenesEnabled>
     <screenHeight>720</screenHeight>
@@ -37,7 +37,7 @@
     <scene sceneId="9f94a02e-462f-4b4b-8101-b66d98ebe8c2">
       <name>Office</name>
       <objectList>
-        <object type="Sprite" spriteId="17df0382-1107-418d-9a1a-d978ef65b41a" name="Fundo">
+        <object type="Sprite" spriteId="17df0382-1107-418d-9a1a-d978ef65b41a" name="Background">
           <lookList>
             <look fileName="1000449537.jpg" lookId="44821c83-de77-4c76-a671-eef57626d510" name="Office">
               <isWebRequest>false</isWebRequest>
@@ -52,12 +52,12 @@
                   <brickId>4dcb0384-dc1b-45c7-aa1b-61796e08947a</brickId>
                   <commentedOut>false</commentedOut>
                   <formulaList>
-                    <formula category="X_POSITION">
+                    <formula category="Y_POSITION">
                       <additionalChildren/>
                       <type>NUMBER</type>
                       <value>0</value>
                     </formula>
-                    <formula category="Y_POSITION">
+                    <formula category="X_POSITION">
                       <additionalChildren/>
                       <type>NUMBER</type>
                       <value>0</value>
@@ -90,11 +90,6 @@
                       <type>NUMBER</type>
                       <value>0.4</value>
                     </formula>
-                    <formula category="Y_DESTINATION">
-                      <additionalChildren/>
-                      <type>NUMBER</type>
-                      <value>0</value>
-                    </formula>
                     <formula category="X_DESTINATION">
                       <additionalChildren/>
                       <rightChild>
@@ -104,6 +99,11 @@
                       </rightChild>
                       <type>OPERATOR</type>
                       <value>MINUS</value>
+                    </formula>
+                    <formula category="Y_DESTINATION">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>0</value>
                     </formula>
                   </formulaList>
                 </brick>
@@ -123,15 +123,15 @@
                       <type>NUMBER</type>
                       <value>0.4</value>
                     </formula>
-                    <formula category="Y_DESTINATION">
-                      <additionalChildren/>
-                      <type>NUMBER</type>
-                      <value>0</value>
-                    </formula>
                     <formula category="X_DESTINATION">
                       <additionalChildren/>
                       <type>NUMBER</type>
                       <value>200</value>
+                    </formula>
+                    <formula category="Y_DESTINATION">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>0</value>
                     </formula>
                   </formulaList>
                 </brick>
@@ -161,11 +161,6 @@
                   <brickId>ba18ee0c-1c75-4997-8477-cf1a95b9abed</brickId>
                   <commentedOut>false</commentedOut>
                   <formulaList>
-                    <formula category="X_POSITION">
-                      <additionalChildren/>
-                      <type>NUMBER</type>
-                      <value>642</value>
-                    </formula>
                     <formula category="Y_POSITION">
                       <additionalChildren/>
                       <rightChild>
@@ -175,6 +170,11 @@
                       </rightChild>
                       <type>OPERATOR</type>
                       <value>MINUS</value>
+                    </formula>
+                    <formula category="X_POSITION">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>642</value>
                     </formula>
                   </formulaList>
                 </brick>
@@ -278,6 +278,11 @@
                       <brickId>950f11af-9293-4131-ae13-e2624bd14c65</brickId>
                       <commentedOut>false</commentedOut>
                       <formulaList>
+                        <formula category="Y_POSITION">
+                          <additionalChildren/>
+                          <type>NUMBER</type>
+                          <value>0</value>
+                        </formula>
                         <formula category="X_POSITION">
                           <additionalChildren/>
                           <rightChild>
@@ -287,11 +292,6 @@
                           </rightChild>
                           <type>OPERATOR</type>
                           <value>MINUS</value>
-                        </formula>
-                        <formula category="Y_POSITION">
-                          <additionalChildren/>
-                          <type>NUMBER</type>
-                          <value>0</value>
                         </formula>
                       </formulaList>
                     </brick>
@@ -318,15 +318,15 @@
                       <brickId>b6d91c91-e44b-4271-950a-5ad0620ce443</brickId>
                       <commentedOut>false</commentedOut>
                       <formulaList>
-                        <formula category="X_POSITION">
-                          <additionalChildren/>
-                          <type>NUMBER</type>
-                          <value>600</value>
-                        </formula>
                         <formula category="Y_POSITION">
                           <additionalChildren/>
                           <type>NUMBER</type>
                           <value>0</value>
+                        </formula>
+                        <formula category="X_POSITION">
+                          <additionalChildren/>
+                          <type>NUMBER</type>
+                          <value>600</value>
                         </formula>
                       </formulaList>
                     </brick>
@@ -337,6 +337,20 @@
               <scriptId>f872d575-5715-4196-8658-cf7e7cb8db6e</scriptId>
             </script>
           </scriptList>
+          <nfcTagList/>
+          <userVariables/>
+          <userLists/>
+          <userDefinedBrickList/>
+        </object>
+        <object type="Sprite" spriteId="bfbba906-88e6-4a95-85bc-b2c89f08dc3c" name="oi">
+          <lookList>
+            <look fileName="My actor or object.png" lookId="d3ad0b35-042c-405d-a8d9-28b8e4947ab6" name="oi">
+              <isWebRequest>false</isWebRequest>
+              <valid>true</valid>
+            </look>
+          </lookList>
+          <soundList/>
+          <scriptList/>
           <nfcTagList/>
           <userVariables/>
           <userLists/>
