@@ -85,6 +85,11 @@
                   <brickId>e7983a00-fded-48ec-ba9b-5c8d3f46c5b6</brickId>
                   <commentedOut>false</commentedOut>
                   <formulaList>
+                    <formula category="Y_DESTINATION">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>0</value>
+                    </formula>
                     <formula category="DURATION_IN_SECONDS">
                       <additionalChildren/>
                       <type>NUMBER</type>
@@ -100,11 +105,6 @@
                       <type>OPERATOR</type>
                       <value>MINUS</value>
                     </formula>
-                    <formula category="Y_DESTINATION">
-                      <additionalChildren/>
-                      <type>NUMBER</type>
-                      <value>0</value>
-                    </formula>
                   </formulaList>
                 </brick>
               </brickList>
@@ -118,6 +118,11 @@
                   <brickId>a8a7c5b0-fd23-4758-8c14-7c56b93f0cdc</brickId>
                   <commentedOut>false</commentedOut>
                   <formulaList>
+                    <formula category="Y_DESTINATION">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>0</value>
+                    </formula>
                     <formula category="DURATION_IN_SECONDS">
                       <additionalChildren/>
                       <type>NUMBER</type>
@@ -127,11 +132,6 @@
                       <additionalChildren/>
                       <type>NUMBER</type>
                       <value>200</value>
-                    </formula>
-                    <formula category="Y_DESTINATION">
-                      <additionalChildren/>
-                      <type>NUMBER</type>
-                      <value>0</value>
                     </formula>
                   </formulaList>
                 </brick>
