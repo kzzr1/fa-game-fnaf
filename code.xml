@@ -22,7 +22,7 @@
     <platform>Android</platform>
     <platformVersion>35</platformVersion>
     <programLicense></programLicense>
-    <programName>fa game fnaf</programName>
+    <programName>five nights sla</programName>
     <remixOf></remixOf>
     <scenesEnabled>true</scenesEnabled>
     <screenHeight>720</screenHeight>
@@ -37,7 +37,7 @@
     <scene sceneId="9f94a02e-462f-4b4b-8101-b66d98ebe8c2">
       <name>Office</name>
       <objectList>
-        <object type="Sprite" spriteId="17df0382-1107-418d-9a1a-d978ef65b41a" name="Fundo">
+        <object type="Sprite" spriteId="17df0382-1107-418d-9a1a-d978ef65b41a" name="Background">
           <lookList>
             <look fileName="1000449537.jpg" lookId="44821c83-de77-4c76-a671-eef57626d510" name="Office">
               <isWebRequest>false</isWebRequest>
@@ -342,19 +342,25 @@
           <userLists/>
           <userDefinedBrickList/>
         </object>
+        <object type="Sprite" spriteId="bfbba906-88e6-4a95-85bc-b2c89f08dc3c" name="oi">
+          <lookList>
+            <look fileName="My actor or object.png" lookId="d3ad0b35-042c-405d-a8d9-28b8e4947ab6" name="oi">
+              <isWebRequest>false</isWebRequest>
+              <valid>true</valid>
+            </look>
+          </lookList>
+          <soundList/>
+          <scriptList/>
+          <nfcTagList/>
+          <userVariables/>
+          <userLists/>
+          <userDefinedBrickList/>
+        </object>
       </objectList>
     </scene>
   </scenes>
   <programVariableList>
-    <userVariable type="UserVariable" serialization="custom">
-      <userVariable>
-        <default>
-          <initialIndex>1</initialIndex>
-          <deviceValueKey>2b146413-6c1d-474f-bc73-577a31c0eea7</deviceValueKey>
-          <name>movimento da câmera </name>
-        </default>
-      </userVariable>
-    </userVariable>
+    <userVariable reference="../../scenes/scene/objectList/object[2]/scriptList/script[2]/brickList/brick/elseBranchBricks/brick/userVariable"/>
   </programVariableList>
   <programListOfLists/>
   <programMultiplayerVariableList/>
